@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GreenGo Logistics - Entregas Pendientes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#4CAF50",
+            "background-light": "#F5F5F5",
+            "background-dark": "#1a1a1a",
+            "card-light": "#FFFFFF",
+            "card-dark": "#2c2c2c",
+            "text-light-primary": "#333333",
+            "text-dark-primary": "#E0E0E0",
+            "text-light-secondary": "#616161",
+            "text-dark-secondary": "#BDBDBD",
+          },
+          fontFamily: {
+            "display": ["Work Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem", 
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-text-light-primary dark:text-text-dark-primary text-2xl">menu</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-text-light-primary dark:text-text-dark-primary">Entregas Pendientes</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex h-12 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-transparent text-text-light-primary dark:text-text-dark-primary min-w-0 p-0">
+<span class="material-symbols-outlined text-2xl">filter_list</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 space-y-3 p-4 pb-28">
+<!-- High Priority Delivery Item -->
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm border-l-4 border-orange-500">
+<div class="flex items-center justify-center rounded-lg bg-orange-100 dark:bg-orange-900/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-400">local_shipping</span>
+</div>
+<div class="flex flex-1 flex-col justify-center gap-0.5">
+<p class="text-base font-medium leading-normal text-text-light-primary dark:text-text-dark-primary">Pedido #1024</p>
+<p class="text-sm font-normal leading-normal text-orange-600 dark:text-orange-400">Urgente: 14:00 - 14:30</p>
+<p class="text-sm font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">Ana Pérez, Av. Siempreviva 742</p>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<button class="flex items-center justify-center size-10 rounded-full border-2 border-gray-300 dark:border-gray-600 hover:bg-primary/10 hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary">check</span>
+</button>
+</div>
+</div>
+<!-- Standard Delivery Item -->
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<div class="flex items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">description</span>
+</div>
+<div class="flex flex-1 flex-col justify-center gap-0.5">
+<p class="text-base font-medium leading-normal text-text-light-primary dark:text-text-dark-primary">Pedido #1025</p>
+<p class="text-sm font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">14:45 - 15:00</p>
+<p class="text-sm font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">Juan Rodríguez, C. Falsa 123</p>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<button class="flex items-center justify-center size-10 rounded-full border-2 border-gray-300 dark:border-gray-600 hover:bg-primary/10 hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary">check</span>
+</button>
+</div>
+</div>
+<!-- Another Standard Delivery Item -->
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm">
+<div class="flex items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/50 shrink-0 size-12">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">fastfood</span>
+</div>
+<div class="flex flex-1 flex-col justify-center gap-0.5">
+<p class="text-base font-medium leading-normal text-text-light-primary dark:text-text-dark-primary">Pedido #1026</p>
+<p class="text-sm font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">15:10 - 15:25</p>
+<p class="text-sm font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">Carlos Sanchez, Calle Luna 45</p>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<button class="flex items-center justify-center size-10 rounded-full border-2 border-gray-300 dark:border-gray-600 hover:bg-primary/10 hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-text-light-secondary dark:text-text-dark-secondary">check</span>
+</button>
+</div>
+</div>
+<!-- Completed Delivery Item -->
+<div class="flex gap-4 rounded-lg bg-card-light dark:bg-card-dark p-4 shadow-sm opacity-60">
+<div class="flex items-center justify-center rounded-lg bg-gray-200 dark:bg-gray-700 shrink-0 size-12">
+<span class="material-symbols-outlined text-gray-500">local_shipping</span>
+</div>
+<div class="flex flex-1 flex-col justify-center gap-0.5">
+<p class="text-base font-medium leading-normal text-text-light-secondary dark:text-text-dark-secondary line-through">Pedido #1021</p>
+<p class="text-sm font-bold leading-normal text-primary">Completado</p>
+<p class="text-sm font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary line-through">Luisa Martínez, Plaza Mayor 1</p>
+</div>
+<div class="shrink-0 flex items-center justify-center">
+<div class="flex size-10 items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Empty State Example -->
+<!-- 
+      <div class="flex flex-col items-center justify-center text-center mt-16 px-6">
+        <span class="material-symbols-outlined text-6xl text-gray-400 dark:text-gray-600">task_alt</span>
+        <h3 class="text-lg font-bold text-text-light-primary dark:text-text-dark-primary mt-4">¡Todo listo por hoy!</h3>
+        <p class="text-text-light-secondary dark:text-text-dark-secondary mt-1">No tienes entregas pendientes. ¡Buen trabajo!</p>
+      </div>
+      -->
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-0 left-0 right-0 flex justify-center p-6 bg-transparent">
+<button class="flex h-14 w-full max-w-xs cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-full bg-primary text-text-light-primary dark:text-text-dark-primary shadow-lg hover:shadow-xl transition-shadow">
+<span class="material-symbols-outlined text-2xl font-semibold">map</span>
+<span class="truncate text-base font-bold leading-normal tracking-[0.015em]">Optimizar y Ver Ruta</span>
+</button>
+</div>
+</div>
+</body></html>
